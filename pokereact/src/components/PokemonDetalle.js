@@ -13,7 +13,7 @@ const PokemonDetalle = (props) => {
     const [baseDefensa, setbaseDefensa ] = useState (50);
     const [baseHp, setbaseHP ] = useState (50);
 
-    useEffect () => {
+    useEffect(() => {
          axios.get("https://pokeapi.co/api/v2/pokemon/"+params.pokemon)
         .then( (respuesta) => {
             setImageSrc(respuesta.data.sprites.front_default);
@@ -24,6 +24,7 @@ const PokemonDetalle = (props) => {
         }).catch( (error) => {
             setHayError(true);
         })
+    },[]);
 
     return hayError ? <p>ALGO HA IDO MAL.VETE A CASA</p>
     : <div>
@@ -38,4 +39,4 @@ const PokemonDetalle = (props) => {
     </div>
 }
 export default PokemonDetalle;
-    }
+    

@@ -8,7 +8,7 @@ function App() {
   return <BrowserRouter>
     <Routes>
       <Route path='/' element={<Principal/>}/>
-      <Route path='/detalle/:id' element={<PokemonDetalle/>}/>
+      <Route path='/detalle/:pokemon' element={<PokemonDetalle/>}/>
     </Routes>
   </BrowserRouter>
     
